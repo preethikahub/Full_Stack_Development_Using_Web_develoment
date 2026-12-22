@@ -1,0 +1,32 @@
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f2f2f2;
+}
+.container{
+     width: 350px;
+     margin:40px auto;
+     padding:20px;
+     background:white;
+     border-radius:10px;
+}
+h2{
+    text-align:center;
+    color:navy;
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    box-sizing: border-box;
+}
+button{
+    width:100%;
+    padding:10px;
+    background:navy;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+button:hover{
+    background:blue;
+}
